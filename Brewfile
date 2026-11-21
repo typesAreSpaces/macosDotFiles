@@ -11,12 +11,12 @@ tap "railwaycat/emacsmacport", trusted: true
 tap "rbenv/tap", trusted: true
 tap "romkatv/powerlevel10k", trusted: true
 tap "sanyam-g/switch", "https://github.com/Sanyam-G/homebrew-switch", trusted: true
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@78"
 # TIFF library and utilities
 brew "libtiff"
 # OpenType text shaping engine
 brew "harfbuzz"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@78"
 # Framework for layout and rendering of i18n text
 brew "pango"
 # Library to render SVG files using Cairo
@@ -281,6 +281,8 @@ brew "rbenv/tap/openssl@1.0"
 brew "rbenv/tap/openssl@1.1"
 # Application launcher and productivity software
 cask "alfred"
+# Tool to flash OS images to SD cards & USB drives
+cask "balenaetcher"
 # Web browser focusing on privacy
 cask "brave-browser"
 # Anthropic's official Claude AI desktop app
@@ -289,6 +291,8 @@ cask "claude"
 cask "claude-code"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
+# Server and cloud storage browser
+cask "cyberduck"
 # GNU Emacs text editor
 cask "emacs-app"
 # Web browser
@@ -312,6 +316,8 @@ cask "karabiner-elements"
 cask "kdenlive"
 # Tool to prevent the system from going into sleep mode
 cask "keepingyouawake"
+# Open-source keystroke visualiser
+cask "keycastr"
 # Privacy-first, open-source platform for knowledge sharing and management
 cask "logseq"
 # Full TeX Live distribution with GUI applications
@@ -328,6 +334,8 @@ cask "qbittorrent"
 cask "rectangle"
 # PDF reader and note-taking application
 cask "skim"
+# Customizable email client
+cask "thunderbird"
 # Open-source code editor
 cask "visual-studio-code"
 # Multimedia player
