@@ -18,7 +18,13 @@ libname := libname, "/Users/typesarespaces/Documents/Projects/dev/MaplePackages/
 libname := libname, "/Users/typesarespaces/Documents/Projects/dev/MaplePackages/StrictlyPositiveMultivariateCert":
 
 libname := libname, "/Users/typesarespaces/Documents/Projects/dev/BasicLemma":
-libname := libname, "/Users/typesarespaces/Documents/Projects/dev/StrictlyPositiveCert":
+
+#libname := libname, "/Users/typesarespaces/Documents/Projects/dev/StrictlyPositiveCert":
+#libname := libname, "/Users/typesarespaces/Documents/Projects/dev/StrictlyPositiveCert-experiment_eps":
+libname := libname, "/Users/typesarespaces/Documents/Projects/dev/StrictlyPositiveCert-experiment_eps_no_avkl":
+#libname := libname, "/Users/typesarespaces/Documents/Projects/dev/StrictlyPositiveCert-experiment_eps_univheuristics":
+#libname := libname, "/Users/typesarespaces/Documents/Projects/dev/StrictlyPositiveCert-experiment_eps_univheuristics_no_avkl":
+
 libname := libname, "/Users/typesarespaces/Documents/Projects/dev/SatQMCert":
 libname := libname, "/Users/typesarespaces/Documents/Projects/dev/MonogenicCert":
 libname := libname, "/Users/typesarespaces/Documents/Projects/dev/WeifengCertificates":
